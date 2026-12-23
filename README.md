@@ -116,3 +116,20 @@ This project demonstrates the use of Microsoft Power BI for e-commerce sales ana
 It helps understand sales trends, customer purchasing behaviour, product performance, geographical sales distribution, and profitability.
 
 The interactive dashboard makes it easier to monitor business performance and supports data-driven decision-making.
+
+
+
+
+
+```markdown
+## 📁 Project Structure
+
+```text
+Saifi-Ecommerce-Sales-Dashboard/
+│
+├── README.md
+├── Saifi_Ecommerce_Sales_Dashboard.pbix
+├── Saifi_Ecommerce_Sales_Dashboard.png
+│
+└── Dataset/
+    └── Ecommerce_Sales_Data.xlsx
